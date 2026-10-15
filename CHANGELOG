@@ -1,3 +1,5 @@
+* Add support for Python 3.15
+
 Version 1.0.0 - 2026-07-16
 --------------------------
 * Replace python-magic dependency by puremagic
